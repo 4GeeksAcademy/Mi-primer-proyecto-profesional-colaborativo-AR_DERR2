@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Revisa tu bolsa de compra en Maison Aurore. Esenciales contemporáneos de inspiración francesa.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Bolsa de compra | Maison Aurore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Bolsa de compra",
+    "description": "Revisa tu bolsa de compra en Maison Aurore.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Maison Aurore",
+      "url": "https://maisonaurore.fr"
+    }
+  }
+  </script>
+</head>
+<body class="bg-[#f7f5f0] text-[#20231f] antialiased">
+  <div class="bg-[#26352c] px-4 py-2 text-center text-xs tracking-[0.16em] text-white">ENVÍO GRATUITO EN FRANCIA A PARTIR DE 120 €</div>
+
+  <header class="border-b border-[#e7e4dc] bg-[#f7f5f0]">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8">
+      <a href="index.html" class="font-serif text-2xl tracking-[0.18em] text-[#26352c]" aria-label="Maison Aurore, inicio">MAISON AURORE</a>
+
+      <form action="catalogo.html" method="get" class="order-3 flex w-full items-center border-b border-[#a7aaa2] pb-2 md:order-none md:mx-8 md:max-w-sm md:flex-1">
+        <label for="site-search" class="sr-only">Buscar productos</label>
+        <input id="site-search" name="q" type="search" placeholder="Buscar prendas..." class="w-full bg-transparent text-sm outline-none placeholder:text-[#777b73]">
+        <button type="submit" class="text-sm text-[#51584f] hover:text-[#26352c]" aria-label="Buscar">Buscar</button>
+      </form>
+
+      <div class="flex items-center gap-5 text-sm">
+        <a href="#footer" class="hover:text-[#687663]">Mi cuenta</a>
+        <a href="carrito.html" class="relative" aria-label="Bolsa de compra, artículos añadidos">Bolsa <span data-cart-count class="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#26352c] px-1 text-[10px] text-white">3</span></a>
+      </div>
+
+      <nav aria-label="Navegación principal" class="order-4 flex w-full justify-center gap-8 border-t border-[#e7e4dc] pt-4 text-xs uppercase tracking-[0.14em] md:order-none md:w-auto md:border-0 md:pt-0">
+        <a href="index.html" class="hover:text-[#687663]">Inicio</a>
+        <a href="catalogo.html" class="hover:text-[#687663]">Catálogo</a>
+        <a href="producto.html" class="hover:text-[#687663]">Selección</a>
+        <a href="carrito.html" aria-current="page" class="font-semibold text-[#26352c]">Bolsa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-5 py-12 sm:py-16 lg:px-8">
+      <!-- Título de página -->
+      <div class="mb-10">
+        <p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#687663]">Tu selección</p>
+        <h1 class="font-serif text-3xl sm:text-4xl">Bolsa de compra</h1>
+        <p class="mt-2 text-sm text-[#777b73]">Revisa los artículos antes de finalizar tu pedido.</p>
+      </div>
+
+      <div class="grid gap-10 lg:grid-cols-[1fr_380px] lg:gap-12">
+        <!-- Columna izquierda: listado de productos -->
+        <div>
+          <!-- Producto 1 -->
+          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 sm:flex-nowrap sm:pb-8">
+            <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=300&q=85" alt="Camisa de lino Serein en tono natural" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="flex flex-1 flex-col gap-2">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="text-sm font-semibold text-[#26352c]">Camisa de lino Serein</h2>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Talla: M</p>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Lino europeo · Natural</p>
+                </div>
+                <p class="whitespace-nowrap text-sm font-semibold">89 €</p>
+              </div>
+              <div class="mt-auto flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <div class="flex items-center border border-[#d4d2cb]">
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>1</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-[#26352c]" data-line-total>89 €</p>
+                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 2 -->
+          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
+            <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
+              <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=300&q=85" alt="Pantalón Épure de silueta recta" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="flex flex-1 flex-col gap-2">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="text-sm font-semibold text-[#26352c]">Pantalón Épure</h2>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Talla: 38</p>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Algodón orgánico · Crudo</p>
+                </div>
+                <p class="whitespace-nowrap text-sm font-semibold">125 €</p>
+              </div>
+              <div class="mt-auto flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <div class="flex items-center border border-[#d4d2cb]">
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>2</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-[#26352c]" data-line-total>250 €</p>
+                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 3 -->
+          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
+            <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=85" alt="Zapatilla Cour de estilo urbano" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="flex flex-1 flex-col gap-2">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="text-sm font-semibold text-[#26352c]">Zapatilla Cour</h2>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Talla: 40</p>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Piel y goma reciclada · Blanco</p>
+                </div>
+                <p class="whitespace-nowrap text-sm font-semibold">110 €</p>
+              </div>
+              <div class="mt-auto flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <div class="flex items-center border border-[#d4d2cb]">
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>1</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-[#26352c]" data-line-total>110 €</p>
+                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Enlace para seguir comprando -->
+          <div class="mt-6 text-center sm:text-left">
+            <a href="catalogo.html" class="text-xs uppercase tracking-[0.14em] underline underline-offset-4 transition hover:text-[#687663]">← Seguir comprando</a>
+          </div>
+        </div>
+
+        <!-- Columna derecha: cuadro de totalización -->
+        <aside class="lg:sticky lg:top-28 lg:self-start">
+          <div class="border border-[#e7e4dc] bg-white p-6 sm:p-8">
+            <h2 class="mb-6 font-serif text-xl tracking-[0.08em] text-[#26352c]">Resumen del pedido</h2>
+
+            <div class="space-y-3 text-sm">
+              <div class="flex justify-between">
+                <span class="text-[#777b73]">Subtotal</span>
+                <span data-summary-subtotal class="font-medium">449 €</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-[#777b73]">Envío</span>
+                <span data-summary-shipping class="font-medium text-[#687663]">Gratis</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-[#777b73]">IVA (20%)</span>
+                <span data-summary-tax class="font-medium">89,80 €</span>
+              </div>
+            </div>
+
+            <div class="my-5 border-t border-[#e7e4dc]"></div>
+
+            <div class="flex justify-between text-base">
+              <span class="font-semibold text-[#26352c]">Total</span>
+              <span data-summary-total class="font-serif text-xl font-semibold text-[#26352c]">538,80 €</span>
+            </div>
+
+            <a href="checkout.html" class="mt-7 flex w-full items-center justify-center gap-3 bg-[#26352c] px-6 py-4 text-xs uppercase tracking-[0.16em] text-white transition hover:bg-[#1d2a23]">
+              Comprar
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <p class="mt-4 text-center text-[10px] uppercase tracking-[0.12em] text-[#a7aaa2]">Pago 100% seguro</p>
+
+            <!-- Cupón de descuento -->
+            <div class="mt-6 border-t border-[#e7e4dc] pt-6">
+              <form onsubmit="applyCoupon(event)" class="flex gap-2">
+                <label for="coupon" class="sr-only">Código de descuento</label>
+                <input id="coupon" type="text" placeholder="Código promocional" class="flex-1 border border-[#d4d2cb] bg-transparent px-3 py-2.5 text-xs uppercase tracking-[0.1em] outline-none placeholder:text-[#a7aaa2] focus:border-[#26352c]">
+                <button type="submit" class="border border-[#26352c] px-4 py-2.5 text-xs uppercase tracking-[0.1em] text-[#26352c] transition hover:bg-[#26352c] hover:text-white">Aplicar</button>
+              </form>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sección de garantía -->
+    <section class="border-t border-[#e7e4dc] bg-[#ebe9e2]">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-5 py-10 text-center sm:grid-cols-3 sm:gap-8 lg:px-8">
+        <div>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#687663]">Envío gratuito</p>
+          <p class="mt-1 text-sm text-[#777b73]">En pedidos superiores a 120 €</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#687663]">Devoluciones fáciles</p>
+          <p class="mt-1 text-sm text-[#777b73]">Hasta 30 días para cambiar de opinión</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#687663]">Atención personalizada</p>
+          <p class="mt-1 text-sm text-[#777b73]">hola@maisonaurore.fr</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-[#26352c] text-[#f7f5f0]">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div>
+        <a href="index.html" class="font-serif text-xl tracking-[0.16em]">MAISON AURORE</a>
+        <p class="mt-4 max-w-xs text-sm leading-6 text-[#c2c9c0]">Esenciales contemporáneos, diseñados para durar. Una maison independiente con raíces en París.</p>
+      </div>
+      <div>
+        <h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Categorías</h2>
+        <ul class="space-y-2 text-sm text-[#c2c9c0]">
+          <li><a href="catalogo.html?category=calzado" class="hover:text-white">Calzado</a></li>
+          <li><a href="catalogo.html?category=camisas" class="hover:text-white">Camisas</a></li>
+          <li><a href="catalogo.html?category=pantalones" class="hover:text-white">Pantalones</a></li>
+          <li><a href="catalogo.html?category=accesorios" class="hover:text-white">Accesorios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="mb-4 text-xs uppercase tracking-[0.16em]">La maison</h2>
+        <ul class="space-y-2 text-sm text-[#c2c9c0]">
+          <li><a href="#footer" class="hover:text-white">Sobre la marca</a></li>
+          <li><a href="#footer" class="hover:text-white">Términos y condiciones</a></li>
+          <li><a href="#footer" class="hover:text-white">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Contacto</h2>
+        <p class="text-sm leading-6 text-[#c2c9c0]">
+          <a href="mailto:bonjour@maisonaurore.fr" class="hover:text-white">bonjour@maisonaurore.fr</a><br>
+          París, Francia
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-white/15 px-5 py-5 text-center text-xs text-[#c2c9c0]">
+      © 2026 Maison Aurore. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script>
+    // Función para cambiar cantidad
+    function changeQty(btn, delta) {
+      var container = btn.closest('.flex.items-center');
+      var qtySpan = container.querySelector('[data-qty]');
+      var item = btn.closest('article');
+      var priceText = item.querySelector('.whitespace-nowrap.text-sm.font-semibold').textContent.replace('€', '').trim();
+      var unitPrice = parseFloat(priceText.replace(',', '.'));
+      var current = parseInt(qtySpan.textContent, 10);
+      var newQty = current + delta;
+      if (newQty < 1) newQty = 1;
+      qtySpan.textContent = newQty;
+
+      // Actualizar total por línea
+      var lineTotal = item.querySelector('[data-line-total]');
+      var total = (unitPrice * newQty).toFixed(2).replace('.', ',');
+      lineTotal.textContent = total + ' €';
+
+      // Recalcular resumen
+      recalcSummary();
+    }
+
+    // Función para eliminar producto
+    function removeItem(btn) {
+      var item = btn.closest('article');
+      item.style.transition = 'opacity 0.3s';
+      item.style.opacity = '0';
+      setTimeout(function() {
+        item.remove();
+        recalcSummary();
+        updateCartCount();
+        // Mostrar mensaje si no quedan artículos
+        var remaining = document.querySelectorAll('article');
+        if (remaining.length === 0) {
+          document.querySelector('.grid.gap-10').innerHTML = '<div class="col-span-full py-20 text-center"><p class="text-lg text-[#777b73]">Tu bolsa está vacía.</p><a href="catalogo.html" class="mt-4 inline-flex items-center gap-3 border border-[#26352c] px-6 py-4 text-xs uppercase tracking-[0.16em] text-[#26352c] transition hover:bg-[#26352c] hover:text-white">Explorar catálogo</a></div>';
+        }
+      }, 300);
+    }
+
+    // Recalcular el resumen del pedido
+    function recalcSummary() {
+      var items = document.querySelectorAll('article');
+      var subtotal = 0;
+      var itemCount = 0;
+      items.forEach(function(item) {
+        var priceText = item.querySelector('.whitespace-nowrap.text-sm.font-semibold').textContent.replace('€', '').trim();
+        var unitPrice = parseFloat(priceText.replace(',', '.'));
+        var qty = parseInt(item.querySelector('[data-qty]').textContent, 10);
+        subtotal += unitPrice * qty;
+        itemCount += qty;
+      });
+
+      var shipping = subtotal >= 120 ? 0 : 9.99;
+      var tax = subtotal * 0.20;
+      var total = subtotal + tax + shipping;
+
+      // Formatear números con coma decimal
+      var fmt = function(n) { return n.toFixed(2).replace('.', ','); };
+
+      document.querySelector('[data-summary-subtotal]').textContent = fmt(subtotal) + ' €';
+      document.querySelector('[data-summary-tax]').textContent = fmt(tax) + ' €';
+      document.querySelector('[data-summary-total]').textContent = fmt(total) + ' €';
+      document.querySelector('[data-summary-shipping]').textContent = shipping === 0 ? 'Gratis' : fmt(shipping) + ' €';
+
+      // Actualizar contador del header
+      var badges = document.querySelectorAll('[data-cart-count]');
+      badges.forEach(function(badge) {
+        badge.textContent = itemCount;
+      });
+    }
+
+    // Aplicar cupón de descuento
+    function applyCoupon(e) {
+      e.preventDefault();
+      var input = document.getElementById('coupon');
+      var code = input.value.trim().toUpperCase();
+      if (code === '') return;
+      if (code === 'BIENVENIDO10') {
+        alert('¡Cupón aplicado! 10% de descuento en tu próximo pedido.');
+        input.value = '';
+      } else {
+        alert('Código no válido. Intenta con BIENVENIDO10');
+      }
+    }
+
+    // Actualizar contador del header
+    function updateCartCount() {
+      var items = document.querySelectorAll('article');
+      var totalQty = 0;
+      items.forEach(function(item) {
+        totalQty += parseInt(item.querySelector('[data-qty]').textContent, 10);
+      });
+      var badges = document.querySelectorAll('[data-cart-count]');
+      badges.forEach(function(badge) {
+        badge.textContent = totalQty;
+      });
+    }
+  </script>
+</body>
+</html>
