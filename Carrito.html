@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Revisa tu bolsa de compra en Maison Aurore. Esenciales contemporáneos de inspiración francesa.">
+  <meta name="description" content="Tu bolsa de compra en Maison Aurore. Revisa tus productos antes de finalizar el pedido.">
   <meta name="theme-color" content="#f7f5f0">
-  <title>Bolsa de compra | Maison Aurore</title>
+  <title>Tu bolsa de compra | Maison Aurore</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script type="application/ld+json">
   {
@@ -53,15 +53,15 @@
       <!-- Título de página -->
       <div class="mb-10">
         <p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#687663]">Tu selección</p>
-        <h1 class="font-serif text-3xl sm:text-4xl">Bolsa de compra</h1>
+        <h1 class="font-serif text-3xl sm:text-4xl">Tu bolsa de compra</h1>
         <p class="mt-2 text-sm text-[#777b73]">Revisa los artículos antes de finalizar tu pedido.</p>
       </div>
 
       <div class="grid gap-10 lg:grid-cols-[1fr_380px] lg:gap-12">
         <!-- Columna izquierda: listado de productos -->
         <div>
-          <!-- Producto 1 -->
-          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 sm:flex-nowrap sm:pb-8">
+          <!-- Producto 1: Camisa de lino Serein -->
+          <div class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 sm:flex-nowrap sm:pb-8">
             <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
               <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=300&q=85" alt="Camisa de lino Serein en tono natural" class="h-full w-full object-cover" loading="lazy">
             </div>
@@ -76,76 +76,73 @@
               </div>
               <div class="mt-auto flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <span class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</span>
                   <div class="flex items-center border border-[#d4d2cb]">
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
-                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>1</span>
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium">1</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad">+</button>
                   </div>
                 </div>
-                <p class="text-sm font-semibold text-[#26352c]" data-line-total>89 €</p>
-                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+                <p class="text-sm font-semibold text-[#26352c]">89 €</p>
               </div>
             </div>
-          </article>
+          </div>
 
-          <!-- Producto 2 -->
-          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
+          <!-- Producto 2: Pantalón sastre Louvre -->
+          <div class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
             <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
-              <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=300&q=85" alt="Pantalón Épure de silueta recta" class="h-full w-full object-cover" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=300&q=85" alt="Pantalón sastre Louvre en tono crudo" class="h-full w-full object-cover" loading="lazy">
             </div>
             <div class="flex flex-1 flex-col gap-2">
               <div class="flex items-start justify-between gap-3">
                 <div>
-                  <h2 class="text-sm font-semibold text-[#26352c]">Pantalón Épure</h2>
+                  <h2 class="text-sm font-semibold text-[#26352c]">Pantalón sastre Louvre</h2>
                   <p class="mt-0.5 text-xs text-[#777b73]">Talla: 38</p>
                   <p class="mt-0.5 text-xs text-[#777b73]">Algodón orgánico · Crudo</p>
                 </div>
-                <p class="whitespace-nowrap text-sm font-semibold">125 €</p>
+                <p class="whitespace-nowrap text-sm font-semibold">120 €</p>
               </div>
               <div class="mt-auto flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <span class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</span>
                   <div class="flex items-center border border-[#d4d2cb]">
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
-                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>2</span>
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium">1</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad">+</button>
                   </div>
                 </div>
-                <p class="text-sm font-semibold text-[#26352c]" data-line-total>250 €</p>
-                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+                <p class="text-sm font-semibold text-[#26352c]">120 €</p>
               </div>
             </div>
-          </article>
+          </div>
 
-          <!-- Producto 3 -->
-          <article class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
+          <!-- Producto 3: Cinturón de piel Marais -->
+          <div class="flex flex-wrap gap-4 border-b border-[#e7e4dc] pb-6 pt-6 sm:flex-nowrap sm:pb-8 sm:pt-8">
             <div class="aspect-[3/4] w-full shrink-0 overflow-hidden bg-[#e8e5de] sm:w-[120px]">
-              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=85" alt="Zapatilla Cour de estilo urbano" class="h-full w-full object-cover" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=300&q=85" alt="Cinturón de piel Marais en negro" class="h-full w-full object-cover" loading="lazy">
             </div>
             <div class="flex flex-1 flex-col gap-2">
               <div class="flex items-start justify-between gap-3">
                 <div>
-                  <h2 class="text-sm font-semibold text-[#26352c]">Zapatilla Cour</h2>
-                  <p class="mt-0.5 text-xs text-[#777b73]">Talla: 40</p>
-                  <p class="mt-0.5 text-xs text-[#777b73]">Piel y goma reciclada · Blanco</p>
+                  <h2 class="text-sm font-semibold text-[#26352c]">Cinturón de piel Marais</h2>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Talla: 90</p>
+                  <p class="mt-0.5 text-xs text-[#777b73]">Piel certificada · Negro</p>
                 </div>
-                <p class="whitespace-nowrap text-sm font-semibold">110 €</p>
+                <p class="whitespace-nowrap text-sm font-semibold">65 €</p>
               </div>
               <div class="mt-auto flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <label class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</label>
+                  <span class="text-xs uppercase tracking-[0.1em] text-[#777b73]">Cant.</span>
                   <div class="flex items-center border border-[#d4d2cb]">
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad" onclick="changeQty(this, -1)">−</button>
-                    <span class="min-w-[2rem] text-center text-sm font-medium" data-qty>1</span>
-                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad" onclick="changeQty(this, 1)">+</button>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Reducir cantidad">−</button>
+                    <span class="min-w-[2rem] text-center text-sm font-medium">2</span>
+                    <button class="px-3 py-1.5 text-xs transition hover:bg-[#e8e5de]" aria-label="Aumentar cantidad">+</button>
                   </div>
                 </div>
-                <p class="text-sm font-semibold text-[#26352c]" data-line-total>110 €</p>
-                <button class="text-xs uppercase tracking-[0.1em] text-[#a7aaa2] transition hover:text-[#c0392b]" aria-label="Eliminar producto" onclick="removeItem(this)">Eliminar</button>
+                <p class="text-sm font-semibold text-[#26352c]">130 €</p>
               </div>
             </div>
-          </article>
+          </div>
 
           <!-- Enlace para seguir comprando -->
           <div class="mt-6 text-center sm:text-left">
@@ -153,7 +150,7 @@
           </div>
         </div>
 
-        <!-- Columna derecha: cuadro de totalización -->
+        <!-- Columna derecha: Resumen del pedido -->
         <aside class="lg:sticky lg:top-28 lg:self-start">
           <div class="border border-[#e7e4dc] bg-white p-6 sm:p-8">
             <h2 class="mb-6 font-serif text-xl tracking-[0.08em] text-[#26352c]">Resumen del pedido</h2>
@@ -161,15 +158,15 @@
             <div class="space-y-3 text-sm">
               <div class="flex justify-between">
                 <span class="text-[#777b73]">Subtotal</span>
-                <span data-summary-subtotal class="font-medium">449 €</span>
+                <span class="font-medium">274 €</span>
               </div>
               <div class="flex justify-between">
                 <span class="text-[#777b73]">Envío</span>
-                <span data-summary-shipping class="font-medium text-[#687663]">Gratis</span>
+                <span class="font-medium text-[#687663]">Gratis</span>
               </div>
               <div class="flex justify-between">
                 <span class="text-[#777b73]">IVA (20%)</span>
-                <span data-summary-tax class="font-medium">89,80 €</span>
+                <span class="font-medium">54,80 €</span>
               </div>
             </div>
 
@@ -177,7 +174,7 @@
 
             <div class="flex justify-between text-base">
               <span class="font-semibold text-[#26352c]">Total</span>
-              <span data-summary-total class="font-serif text-xl font-semibold text-[#26352c]">538,80 €</span>
+              <span class="font-serif text-xl font-semibold text-[#26352c]">328,80 €</span>
             </div>
 
             <a href="checkout.html" class="mt-7 flex w-full items-center justify-center gap-3 bg-[#26352c] px-6 py-4 text-xs uppercase tracking-[0.16em] text-white transition hover:bg-[#1d2a23]">
@@ -189,11 +186,10 @@
 
             <!-- Cupón de descuento -->
             <div class="mt-6 border-t border-[#e7e4dc] pt-6">
-              <form onsubmit="applyCoupon(event)" class="flex gap-2">
-                <label for="coupon" class="sr-only">Código de descuento</label>
-                <input id="coupon" type="text" placeholder="Código promocional" class="flex-1 border border-[#d4d2cb] bg-transparent px-3 py-2.5 text-xs uppercase tracking-[0.1em] outline-none placeholder:text-[#a7aaa2] focus:border-[#26352c]">
-                <button type="submit" class="border border-[#26352c] px-4 py-2.5 text-xs uppercase tracking-[0.1em] text-[#26352c] transition hover:bg-[#26352c] hover:text-white">Aplicar</button>
-              </form>
+              <div class="flex gap-2">
+                <input type="text" placeholder="Código promocional" class="flex-1 border border-[#d4d2cb] bg-transparent px-3 py-2.5 text-xs uppercase tracking-[0.1em] outline-none placeholder:text-[#a7aaa2]">
+                <button class="border border-[#26352c] px-4 py-2.5 text-xs uppercase tracking-[0.1em] text-[#26352c] transition hover:bg-[#26352c] hover:text-white">Aplicar</button>
+              </div>
             </div>
           </div>
         </aside>
@@ -213,7 +209,7 @@
         </div>
         <div>
           <p class="text-xs uppercase tracking-[0.16em] text-[#687663]">Atención personalizada</p>
-          <p class="mt-1 text-sm text-[#777b73]">hola@maisonaurore.fr</p>
+          <p class="mt-1 text-sm text-[#777b73]">bonjour@maisonaurore.fr</p>
         </div>
       </div>
     </section>
@@ -256,102 +252,10 @@
   </footer>
 
   <script>
-    // Función para cambiar cantidad
-    function changeQty(btn, delta) {
-      var container = btn.closest('.flex.items-center');
-      var qtySpan = container.querySelector('[data-qty]');
-      var item = btn.closest('article');
-      var priceText = item.querySelector('.whitespace-nowrap.text-sm.font-semibold').textContent.replace('€', '').trim();
-      var unitPrice = parseFloat(priceText.replace(',', '.'));
-      var current = parseInt(qtySpan.textContent, 10);
-      var newQty = current + delta;
-      if (newQty < 1) newQty = 1;
-      qtySpan.textContent = newQty;
-
-      // Actualizar total por línea
-      var lineTotal = item.querySelector('[data-line-total]');
-      var total = (unitPrice * newQty).toFixed(2).replace('.', ',');
-      lineTotal.textContent = total + ' €';
-
-      // Recalcular resumen
-      recalcSummary();
-    }
-
-    // Función para eliminar producto
-    function removeItem(btn) {
-      var item = btn.closest('article');
-      item.style.transition = 'opacity 0.3s';
-      item.style.opacity = '0';
-      setTimeout(function() {
-        item.remove();
-        recalcSummary();
-        updateCartCount();
-        // Mostrar mensaje si no quedan artículos
-        var remaining = document.querySelectorAll('article');
-        if (remaining.length === 0) {
-          document.querySelector('.grid.gap-10').innerHTML = '<div class="col-span-full py-20 text-center"><p class="text-lg text-[#777b73]">Tu bolsa está vacía.</p><a href="catalogo.html" class="mt-4 inline-flex items-center gap-3 border border-[#26352c] px-6 py-4 text-xs uppercase tracking-[0.16em] text-[#26352c] transition hover:bg-[#26352c] hover:text-white">Explorar catálogo</a></div>';
-        }
-      }, 300);
-    }
-
-    // Recalcular el resumen del pedido
-    function recalcSummary() {
-      var items = document.querySelectorAll('article');
-      var subtotal = 0;
-      var itemCount = 0;
-      items.forEach(function(item) {
-        var priceText = item.querySelector('.whitespace-nowrap.text-sm.font-semibold').textContent.replace('€', '').trim();
-        var unitPrice = parseFloat(priceText.replace(',', '.'));
-        var qty = parseInt(item.querySelector('[data-qty]').textContent, 10);
-        subtotal += unitPrice * qty;
-        itemCount += qty;
-      });
-
-      var shipping = subtotal >= 120 ? 0 : 9.99;
-      var tax = subtotal * 0.20;
-      var total = subtotal + tax + shipping;
-
-      // Formatear números con coma decimal
-      var fmt = function(n) { return n.toFixed(2).replace('.', ','); };
-
-      document.querySelector('[data-summary-subtotal]').textContent = fmt(subtotal) + ' €';
-      document.querySelector('[data-summary-tax]').textContent = fmt(tax) + ' €';
-      document.querySelector('[data-summary-total]').textContent = fmt(total) + ' €';
-      document.querySelector('[data-summary-shipping]').textContent = shipping === 0 ? 'Gratis' : fmt(shipping) + ' €';
-
-      // Actualizar contador del header
-      var badges = document.querySelectorAll('[data-cart-count]');
-      badges.forEach(function(badge) {
-        badge.textContent = itemCount;
-      });
-    }
-
-    // Aplicar cupón de descuento
-    function applyCoupon(e) {
-      e.preventDefault();
-      var input = document.getElementById('coupon');
-      var code = input.value.trim().toUpperCase();
-      if (code === '') return;
-      if (code === 'BIENVENIDO10') {
-        alert('¡Cupón aplicado! 10% de descuento en tu próximo pedido.');
-        input.value = '';
-      } else {
-        alert('Código no válido. Intenta con BIENVENIDO10');
-      }
-    }
-
-    // Actualizar contador del header
-    function updateCartCount() {
-      var items = document.querySelectorAll('article');
-      var totalQty = 0;
-      items.forEach(function(item) {
-        totalQty += parseInt(item.querySelector('[data-qty]').textContent, 10);
-      });
-      var badges = document.querySelectorAll('[data-cart-count]');
-      badges.forEach(function(badge) {
-        badge.textContent = totalQty;
-      });
-    }
+    const savedCount = Number(localStorage.getItem('maison-aurore-cart') || 0);
+    document.querySelectorAll('[data-cart-count]').forEach((badge) => {
+      badge.textContent = Number.isFinite(savedCount) && savedCount > 0 ? savedCount : '0';
+    });
   </script>
 </body>
 </html>
