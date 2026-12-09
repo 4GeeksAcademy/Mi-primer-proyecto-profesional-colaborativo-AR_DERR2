@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre Maison Aurore: esenciales contemporáneos de inspiración francesa, confeccionados para acompañarte temporada tras temporada.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Maison Aurore | Esenciales contemporáneos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f7f5f0] text-[#20231f] antialiased">
+  <div class="bg-[#26352c] px-4 py-2 text-center text-xs tracking-[0.16em] text-white">ENVÍO GRATUITO EN FRANCIA A PARTIR DE 120 €</div>
+  <header class="border-b border-[#e7e4dc] bg-[#f7f5f0]">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8">
+      <a href="index.html" class="font-serif text-2xl tracking-[0.18em] text-[#26352c]" aria-label="Maison Aurore, inicio">MAISON AURORE</a>
+      <form action="catalogo.html" method="get" class="order-3 flex w-full items-center border-b border-[#a7aaa2] pb-2 md:order-none md:mx-8 md:max-w-sm md:flex-1">
+        <label for="site-search" class="sr-only">Buscar productos</label>
+        <input id="site-search" name="q" type="search" placeholder="Buscar prendas..." class="w-full bg-transparent text-sm outline-none placeholder:text-[#777b73]">
+        <button type="submit" class="text-sm text-[#51584f] hover:text-[#26352c]" aria-label="Buscar">Buscar</button>
+      </form>
+      <div class="flex items-center gap-5 text-sm">
+        <a href="#footer" class="hover:text-[#687663]">Mi cuenta</a>
+        <a href="carrito.html" class="relative" aria-label="Bolsa de compra, artículos añadidos">Bolsa <span data-cart-count class="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#26352c] px-1 text-[10px] text-white">0</span></a>
+      </div>
+      <nav aria-label="Navegación principal" class="order-4 flex w-full justify-center gap-8 border-t border-[#e7e4dc] pt-4 text-xs uppercase tracking-[0.14em] md:order-none md:w-auto md:border-0 md:pt-0">
+        <a href="index.html" aria-current="page" class="font-semibold text-[#26352c]">Inicio</a>
+        <a href="catalogo.html" class="hover:text-[#687663]">Catálogo</a>
+        <a href="producto.html" class="hover:text-[#687663]">Selección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative isolate min-h-[560px] overflow-hidden bg-[#29362d] sm:min-h-[640px]">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=2200&amp;q=90" alt="Retrato editorial de moda en tonos naturales" class="absolute inset-0 -z-20 h-full w-full object-cover object-center">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-[#17221c]/80 via-[#17221c]/45 to-transparent"></div>
+      <div class="mx-auto flex min-h-[560px] max-w-7xl items-center px-5 py-20 sm:min-h-[640px] lg:px-8">
+        <div class="max-w-xl text-white">
+          <p class="mb-5 text-xs uppercase tracking-[0.24em] text-[#e2d9c8]">París · Colección Primavera</p>
+          <h1 class="font-serif text-5xl leading-[1.05] sm:text-7xl">El arte de lo esencial.</h1>
+          <p class="mt-6 max-w-md text-base leading-7 text-white/85 sm:text-lg">Una nueva mirada a las piezas que siempre vuelven. Siluetas ligeras, tonos serenos y detalles que perduran.</p>
+          <a href="catalogo.html" class="mt-9 inline-flex items-center gap-5 border border-white px-6 py-4 text-xs uppercase tracking-[0.16em] transition hover:bg-white hover:text-[#26352c]">Descubrir la colección <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <span class="absolute bottom-7 right-6 hidden text-[10px] uppercase tracking-[0.2em] text-white/80 sm:block">Colección 01 — 2026</span>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-16 sm:py-20 lg:px-8">
+      <div class="mb-8 flex items-end justify-between gap-4">
+        <div><p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#687663]">Recién llegados</p><h2 class="font-serif text-3xl sm:text-4xl">Nuevos lanzamientos</h2></div>
+        <a href="catalogo.html" class="text-xs uppercase tracking-[0.14em] underline underline-offset-4 hover:text-[#687663]">Ver todo</a>
+      </div>
+      <div class="grid grid-cols-2 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+        <article class="group">
+          <a href="producto.html?sku=camisa-lino" class="block">
+            <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa de lino Serein en tono natural" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+            <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Camisa de lino Serein</h3><span class="whitespace-nowrap text-sm">89 €</span></div>
+            <p class="mt-1 text-xs text-[#777b73]">Lino europeo</p>
+          </a>
+        </article>
+        <article class="group">
+          <a href="producto.html?sku=pantalon-epure" class="block">
+            <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pantalón Épure de silueta recta" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+            <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Pantalón Épure</h3><span class="whitespace-nowrap text-sm">125 €</span></div>
+            <p class="mt-1 text-xs text-[#777b73]">Algodón orgánico</p>
+          </a>
+        </article>
+        <article class="group">
+          <a href="producto.html?sku=zapatilla-cour" class="block">
+            <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatilla Cour de estilo urbano" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+            <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Zapatilla Cour</h3><span class="whitespace-nowrap text-sm">110 €</span></div>
+            <p class="mt-1 text-xs text-[#777b73]">Piel y goma reciclada</p>
+          </a>
+        </article>
+        <article class="group">
+          <a href="producto.html?sku=camisa-lino" class="block">
+            <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Chaqueta ligera de entretiempo" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+            <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Chaqueta Atelier</h3><span class="whitespace-nowrap text-sm">169 €</span></div>
+            <p class="mt-1 text-xs text-[#777b73]">Sarga de algodón</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-[#ebe9e2]">
+      <div class="mx-auto max-w-7xl px-5 py-16 sm:py-20 lg:px-8">
+        <div class="mb-8 flex items-end justify-between gap-4">
+          <div><p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#687663]">Favoritos de la maison</p><h2 class="font-serif text-3xl sm:text-4xl">Más vendidos</h2></div>
+          <a href="catalogo.html" class="text-xs uppercase tracking-[0.14em] underline underline-offset-4 hover:text-[#687663]">Ver catálogo</a>
+        </div>
+        <div class="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+          <article class="group">
+            <a href="producto.html?sku=camisa-lino" class="block">
+              <div class="aspect-[4/5] overflow-hidden bg-[#dedbd3]"><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa Rivage de algodón en tono claro" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+              <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Camisa Rivage</h3><span class="whitespace-nowrap text-sm">95 €</span></div>
+              <p class="mt-1 text-xs text-[#777b73]">Algodón suave</p>
+            </a>
+          </article>
+          <article class="group">
+            <a href="producto.html?sku=pantalon-epure" class="block">
+              <div class="aspect-[4/5] overflow-hidden bg-[#dedbd3]"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Vaqueros Horizon de corte moderno" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+              <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Vaquero Horizon</h3><span class="whitespace-nowrap text-sm">119 €</span></div>
+              <p class="mt-1 text-xs text-[#777b73]">Denim responsable</p>
+            </a>
+          </article>
+          <article class="group">
+            <a href="producto.html?sku=zapatilla-cour" class="block">
+              <div class="aspect-[4/5] overflow-hidden bg-[#dedbd3]"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatillas Sol de líneas depuradas" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+              <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Zapatilla Sol</h3><span class="whitespace-nowrap text-sm">105 €</span></div>
+              <p class="mt-1 text-xs text-[#777b73]">Piel responsable</p>
+            </a>
+          </article>
+          <article class="group">
+            <a href="producto.html?sku=camisa-lino" class="block">
+              <div class="aspect-[4/5] overflow-hidden bg-[#dedbd3]"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Bolso Atelier de diseño minimalista" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+              <div class="flex justify-between gap-2 pt-3"><h3 class="text-sm">Bolso Atelier</h3><span class="whitespace-nowrap text-sm">145 €</span></div>
+              <p class="mt-1 text-xs text-[#777b73]">Piel certificada</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-16 sm:py-20 lg:px-8">
+      <div class="grid items-center gap-8 bg-[#26352c] px-7 py-10 text-white sm:grid-cols-[1fr_auto] sm:px-12">
+        <div><p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#c5cabb]">Una forma de vestir</p><h2 class="font-serif text-3xl sm:text-4xl">Menos, pero mejor.</h2><p class="mt-3 max-w-xl text-sm leading-6 text-white/75">Descubre prendas versátiles, pensadas para vivir muchos momentos y combinarse a tu manera.</p></div>
+        <a href="catalogo.html" class="inline-flex items-center justify-center border border-white px-6 py-4 text-xs uppercase tracking-[0.16em] transition hover:bg-white hover:text-[#26352c]">Explorar catálogo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-[#26352c] text-[#f7f5f0]">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div><a href="index.html" class="font-serif text-xl tracking-[0.16em]">MAISON AURORE</a><p class="mt-4 max-w-xs text-sm leading-6 text-[#c2c9c0]">Esenciales contemporáneos, diseñados para durar. Una maison independiente con raíces en París.</p></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Categorías</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="catalogo.html?category=calzado" class="hover:text-white">Calzado</a></li><li><a href="catalogo.html?category=camisas" class="hover:text-white">Camisas</a></li><li><a href="catalogo.html?category=pantalones" class="hover:text-white">Pantalones</a></li><li><a href="catalogo.html?category=accesorios" class="hover:text-white">Accesorios</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">La maison</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="#footer" class="hover:text-white">Sobre la marca</a></li><li><a href="#footer" class="hover:text-white">Términos y condiciones</a></li><li><a href="#footer" class="hover:text-white">Política de privacidad</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Contacto</h2><p class="text-sm leading-6 text-[#c2c9c0]"><a href="mailto:bonjour@maisonaurore.fr" class="hover:text-white">bonjour@maisonaurore.fr</a><br>París, Francia</p></div>
+    </div>
+    <div class="border-t border-white/15 px-5 py-5 text-center text-xs text-[#c2c9c0]">© 2026 Maison Aurore. Todos los derechos reservados.</div>
+  </footer>
+  <script>
+    const savedCount = Number(localStorage.getItem('maison-aurore-cart') || 0);
+    document.querySelectorAll('[data-cart-count]').forEach((badge) => {
+      badge.textContent = Number.isFinite(savedCount) && savedCount > 0 ? savedCount : '0';
+    });
+  </script>
+</body>
+</html>

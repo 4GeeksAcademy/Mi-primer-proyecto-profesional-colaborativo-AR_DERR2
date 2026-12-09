@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre los detalles, materiales y tallas de las piezas seleccionadas de Maison Aurore. Diseño contemporáneo y calidad para cada día.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Detalle de producto | Maison Aurore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f7f5f0] text-[#20231f] antialiased">
+  <div class="bg-[#26352c] px-4 py-2 text-center text-xs tracking-[0.16em] text-white">ENVÍO GRATUITO EN FRANCIA A PARTIR DE 120 €</div>
+  <header class="border-b border-[#e7e4dc] bg-[#f7f5f0]">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8">
+      <a href="index.html" class="font-serif text-2xl tracking-[0.18em] text-[#26352c]" aria-label="Maison Aurore, inicio">MAISON AURORE</a>
+      <form action="catalogo.html" method="get" class="order-3 flex w-full items-center border-b border-[#a7aaa2] pb-2 md:order-none md:mx-8 md:max-w-sm md:flex-1">
+        <label for="site-search" class="sr-only">Buscar productos</label>
+        <input id="site-search" name="q" type="search" placeholder="Buscar prendas..." class="w-full bg-transparent text-sm outline-none placeholder:text-[#777b73]">
+        <button type="submit" class="text-sm text-[#51584f] hover:text-[#26352c]" aria-label="Buscar">Buscar</button>
+      </form>
+      <div class="flex items-center gap-5 text-sm">
+        <a href="#footer" class="hover:text-[#687663]">Mi cuenta</a>
+        <a href="carrito.html" class="relative" aria-label="Bolsa de compra, artículos añadidos">Bolsa <span data-cart-count class="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#26352c] px-1 text-[10px] text-white">0</span></a>
+      </div>
+      <nav aria-label="Navegación principal" class="order-4 flex w-full justify-center gap-8 border-t border-[#e7e4dc] pt-4 text-xs uppercase tracking-[0.14em] md:order-none md:w-auto md:border-0 md:pt-0">
+        <a href="index.html" class="hover:text-[#687663]">Inicio</a>
+        <a href="catalogo.html" class="hover:text-[#687663]">Catálogo</a>
+        <a href="producto.html" aria-current="page" class="font-semibold text-[#26352c]">Selección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 pb-20 pt-8 lg:px-8">
+    <nav aria-label="Migas de pan" class="mb-7 text-xs text-[#777b73]">
+      <a href="index.html" class="hover:text-[#26352c]">Inicio</a><span class="mx-2">/</span><a href="catalogo.html" class="hover:text-[#26352c]">Catálogo</a><span class="mx-2">/</span><span id="breadcrumb-name" aria-current="page">Producto</span>
+    </nav>
+    <section class="grid gap-8 lg:grid-cols-2 lg:gap-16">
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-[5rem_1fr]">
+        <div class="hidden flex-col gap-3 sm:flex" aria-label="Miniaturas del producto">
+          <button type="button" class="aspect-[4/5] overflow-hidden border border-[#26352c]"><img id="thumbnail-image" src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="" class="h-full w-full object-cover"></button>
+          <div class="aspect-[4/5] bg-[#e8e5de]"></div>
+          <div class="aspect-[4/5] bg-[#e8e5de]"></div>
+        </div>
+        <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]">
+          <img id="product-image" src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=1100&amp;q=90" alt="Camisa de lino Serein de Maison Aurore" class="h-full w-full object-cover">
+        </div>
+      </div>
+      <div class="flex flex-col justify-center py-2 lg:py-8">
+        <p id="product-category" class="mb-4 text-xs uppercase tracking-[0.2em] text-[#687663]">La colección</p>
+        <h1 id="product-name" class="font-serif text-4xl leading-tight sm:text-5xl">Camisa de lino Serein</h1>
+        <p class="mt-3 text-sm text-[#777b73]">Ref. <span id="product-reference">MA-0142</span></p>
+        <p id="product-price" class="mt-6 text-lg">89 €</p>
+        <p class="mt-5 max-w-xl text-sm leading-7 text-[#656a62]">Una pieza esencial de líneas depuradas, creada para combinar con naturalidad y acompañar el ritmo de cada día.</p>
+
+        <div class="mt-8 border-t border-[#d9d8d0] pt-6">
+          <div class="mb-3 flex items-center justify-between">
+            <label for="product-size" class="text-sm font-medium">Selecciona tu talla</label>
+            <a href="#details" class="text-xs text-[#687663] underline underline-offset-4">Guía de tallas</a>
+          </div>
+          <select id="product-size" class="w-full border border-[#c7c9c1] bg-transparent px-4 py-3 text-sm focus:border-[#26352c] focus:outline-none">
+            <option value="">Elige una talla</option>
+          </select>
+        </div>
+
+        <div class="mt-5 flex items-center gap-4">
+          <label for="product-quantity" class="text-sm font-medium">Cantidad</label>
+          <div class="flex items-center border border-[#c7c9c1]">
+            <button type="button" id="quantity-decrease" class="h-11 w-11 text-lg hover:bg-[#eceae3]" aria-label="Reducir cantidad">−</button>
+            <input id="product-quantity" type="number" min="1" max="10" value="1" class="h-11 w-12 border-x border-[#c7c9c1] bg-transparent text-center text-sm focus:outline-none" aria-label="Cantidad">
+            <button type="button" id="quantity-increase" class="h-11 w-11 text-lg hover:bg-[#eceae3]" aria-label="Aumentar cantidad">+</button>
+          </div>
+        </div>
+        <button id="add-to-cart" type="button" class="mt-6 w-full bg-[#26352c] px-6 py-4 text-sm uppercase tracking-[0.15em] text-white transition hover:bg-[#3b4c40]">Añadir a la bolsa</button>
+        <p id="cart-message" class="mt-3 min-h-5 text-sm text-[#526b54]" aria-live="polite"></p>
+
+        <div id="details" class="mt-5 border-t border-[#d9d8d0]">
+          <details class="border-b border-[#d9d8d0] py-5" open>
+            <summary class="cursor-pointer text-sm font-medium">Descripción y materiales</summary>
+            <p id="product-description" class="mt-3 text-sm leading-7 text-[#656a62]">Lino europeo de tacto suave, con botones naturales y acabado ligero.</p>
+          </details>
+          <details class="border-b border-[#d9d8d0] py-5">
+            <summary class="cursor-pointer text-sm font-medium">Cómo llevarla</summary>
+            <p id="product-uses" class="mt-3 text-sm leading-7 text-[#656a62]">Ideal para jornadas luminosas, escapadas de fin de semana o una cena informal.</p>
+          </details>
+          <details class="border-b border-[#d9d8d0] py-5">
+            <summary class="cursor-pointer text-sm font-medium">Envíos y devoluciones</summary>
+            <p class="mt-3 text-sm leading-7 text-[#656a62]">Envío estándar gratuito en Francia a partir de 120 €. Cambios y devoluciones disponibles durante 30 días.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-20 border-t border-[#d9d8d0] pt-12">
+      <div class="mb-8 flex items-end justify-between gap-4">
+        <div><p class="mb-2 text-xs uppercase tracking-[0.2em] text-[#687663]">La selección</p><h2 class="font-serif text-3xl sm:text-4xl">Tres piezas, un mismo espíritu</h2></div>
+        <a href="catalogo.html" class="hidden text-sm underline underline-offset-4 sm:inline">Ver catálogo</a>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <button type="button" data-product-choice="camisa-lino" class="product-choice group text-left">
+          <span class="block aspect-[4/3] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa de lino clara Serein" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"></span>
+          <span class="mt-3 flex justify-between gap-3 text-sm"><span>Camisa de lino Serein</span><span>89 €</span></span>
+        </button>
+        <button type="button" data-product-choice="pantalon-epure" class="product-choice group text-left">
+          <span class="block aspect-[4/3] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pantalón Épure de corte recto" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"></span>
+          <span class="mt-3 flex justify-between gap-3 text-sm"><span>Pantalón Épure</span><span>125 €</span></span>
+        </button>
+        <button type="button" data-product-choice="zapatilla-cour" class="product-choice group text-left">
+          <span class="block aspect-[4/3] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatilla Cour de estilo urbano" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"></span>
+          <span class="mt-3 flex justify-between gap-3 text-sm"><span>Zapatilla Cour</span><span>110 €</span></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-[#26352c] text-[#f7f5f0]">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div><a href="index.html" class="font-serif text-xl tracking-[0.16em]">MAISON AURORE</a><p class="mt-4 max-w-xs text-sm leading-6 text-[#c2c9c0]">Esenciales contemporáneos, diseñados para durar. Una maison independiente con raíces en París.</p></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Categorías</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="catalogo.html?category=calzado" class="hover:text-white">Calzado</a></li><li><a href="catalogo.html?category=camisas" class="hover:text-white">Camisas</a></li><li><a href="catalogo.html?category=pantalones" class="hover:text-white">Pantalones</a></li><li><a href="catalogo.html?category=accesorios" class="hover:text-white">Accesorios</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">La maison</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="#footer" class="hover:text-white">Sobre la marca</a></li><li><a href="#footer" class="hover:text-white">Términos y condiciones</a></li><li><a href="#footer" class="hover:text-white">Política de privacidad</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Contacto</h2><p class="text-sm leading-6 text-[#c2c9c0]"><a href="mailto:bonjour@maisonaurore.fr" class="hover:text-white">bonjour@maisonaurore.fr</a><br>París, Francia</p></div>
+    </div>
+    <div class="border-t border-white/15 px-5 py-5 text-center text-xs text-[#c2c9c0]">© 2026 Maison Aurore. Todos los derechos reservados.</div>
+  </footer>
+  <script>
+    const products = {
+      'camisa-lino': {
+        name: 'Camisa de lino Serein',
+        category: 'Camisas · Colección permanente',
+        reference: 'MA-0142',
+        price: '89 €',
+        image: 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1100&q=90',
+        alt: 'Camisa de lino Serein de Maison Aurore',
+        description: 'Confeccionada en lino europeo de tacto suave y transpirable, con botones naturales y acabado ligero.',
+        uses: 'Llévala con denim para el día a día o abierta sobre una camiseta en una escapada de fin de semana.',
+        sizes: ['XS', 'S', 'M', 'L']
+      },
+      'pantalon-epure': {
+        name: 'Pantalón Épure',
+        category: 'Pantalones · Colección permanente',
+        reference: 'MA-0238',
+        price: '125 €',
+        image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1100&q=90',
+        alt: 'Pantalón Épure de corte recto',
+        description: 'Sarga de algodón orgánico de peso medio, con corte recto, bolsillos discretos y acabado lavado.',
+        uses: 'Una base versátil para la oficina, paseos urbanos y planes informales de tarde.',
+        sizes: ['36', '38', '40']
+      },
+      'zapatilla-cour': {
+        name: 'Zapatilla Cour',
+        category: 'Calzado · Colección permanente',
+        reference: 'MA-0316',
+        price: '110 €',
+        image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=90',
+        alt: 'Zapatilla Cour de estilo urbano',
+        description: 'Exterior de piel suave con forro transpirable y suela flexible de goma reciclada.',
+        uses: 'Pensada para recorrer la ciudad con comodidad, desde un paseo de mañana hasta una jornada activa.',
+        sizes: ['36', '38', '40']
+      }
+    };
+
+    const productName = document.querySelector('#product-name');
+    const productImage = document.querySelector('#product-image');
+    const productSize = document.querySelector('#product-size');
+    const productQuantity = document.querySelector('#product-quantity');
+    const cartMessage = document.querySelector('#cart-message');
+    const params = new URLSearchParams(window.location.search);
+    let activeProduct = products[params.get('sku')] || products['camisa-lino'];
+
+    function showProduct(product, sku) {
+      activeProduct = product;
+      productName.textContent = product.name;
+      document.querySelector('#breadcrumb-name').textContent = product.name;
+      document.querySelector('#product-category').textContent = product.category;
+      document.querySelector('#product-reference').textContent = product.reference;
+      document.querySelector('#product-price').textContent = product.price;
+      document.querySelector('#product-description').textContent = product.description;
+      document.querySelector('#product-uses').textContent = product.uses;
+      productImage.src = product.image;
+      productImage.alt = product.alt;
+      document.querySelector('#thumbnail-image').src = product.image;
+      productSize.replaceChildren(new Option('Elige una talla', ''));
+      product.sizes.forEach((size) => productSize.add(new Option(size, size)));
+      productSize.value = '';
+      productQuantity.value = '1';
+      cartMessage.textContent = '';
+      history.replaceState(null, '', `${window.location.pathname}?sku=${encodeURIComponent(sku)}`);
+      document.title = `${product.name} | Maison Aurore`;
+    }
+
+    document.querySelectorAll('[data-product-choice]').forEach((choice) => {
+      choice.addEventListener('click', () => {
+        const sku = choice.dataset.productChoice;
+        showProduct(products[sku], sku);
+      });
+    });
+
+    document.querySelector('#quantity-decrease').addEventListener('click', () => {
+      productQuantity.value = Math.max(1, Number(productQuantity.value) - 1);
+    });
+    document.querySelector('#quantity-increase').addEventListener('click', () => {
+      productQuantity.value = Math.min(10, Number(productQuantity.value) + 1);
+    });
+    productQuantity.addEventListener('change', () => {
+      const quantity = Number(productQuantity.value);
+      productQuantity.value = String(Number.isFinite(quantity) ? Math.min(10, Math.max(1, quantity)) : 1);
+    });
+
+    document.querySelector('#add-to-cart').addEventListener('click', () => {
+      if (!productSize.value) {
+        cartMessage.textContent = 'Selecciona una talla antes de continuar.';
+        productSize.focus();
+        return;
+      }
+      const previousCount = Number(localStorage.getItem('maison-aurore-cart') || 0);
+      const nextCount = (Number.isFinite(previousCount) && previousCount > 0 ? previousCount : 0) + Number(productQuantity.value);
+      localStorage.setItem('maison-aurore-cart', String(nextCount));
+      document.querySelectorAll('[data-cart-count]').forEach((badge) => {
+        badge.textContent = String(nextCount);
+      });
+      cartMessage.textContent = `${activeProduct.name} · talla ${productSize.value} añadido a la bolsa.`;
+    });
+
+    const savedCount = Number(localStorage.getItem('maison-aurore-cart') || 0);
+    document.querySelectorAll('[data-cart-count]').forEach((badge) => {
+      badge.textContent = Number.isFinite(savedCount) && savedCount > 0 ? savedCount : '0';
+    });
+    const activeSku = params.get('sku');
+    if (products[activeSku]) showProduct(products[activeSku], activeSku);
+  </script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora la selección de prendas y accesorios de Maison Aurore. Filtra por categoría y talla para encontrar tu próximo esencial.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Catálogo | Maison Aurore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f7f5f0] text-[#20231f] antialiased">
+  <div class="bg-[#26352c] px-4 py-2 text-center text-xs tracking-[0.16em] text-white">ENVÍO GRATUITO EN FRANCIA A PARTIR DE 120 €</div>
+  <header class="border-b border-[#e7e4dc] bg-[#f7f5f0]">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8">
+      <a href="index.html" class="font-serif text-2xl tracking-[0.18em] text-[#26352c]" aria-label="Maison Aurore, inicio">MAISON AURORE</a>
+      <form action="catalogo.html" method="get" class="order-3 flex w-full items-center border-b border-[#a7aaa2] pb-2 md:order-none md:mx-8 md:max-w-sm md:flex-1">
+        <label for="site-search" class="sr-only">Buscar productos</label>
+        <input id="site-search" name="q" type="search" placeholder="Buscar prendas..." class="w-full bg-transparent text-sm outline-none placeholder:text-[#777b73]">
+        <button type="submit" class="text-sm text-[#51584f] hover:text-[#26352c]" aria-label="Buscar">Buscar</button>
+      </form>
+      <div class="flex items-center gap-5 text-sm">
+        <a href="#footer" class="hover:text-[#687663]">Mi cuenta</a>
+        <a href="carrito.html" class="relative" aria-label="Bolsa de compra, artículos añadidos">
+          Bolsa <span data-cart-count class="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#26352c] px-1 text-[10px] text-white">0</span>
+        </a>
+      </div>
+      <nav aria-label="Navegación principal" class="order-4 flex w-full justify-center gap-8 border-t border-[#e7e4dc] pt-4 text-xs uppercase tracking-[0.14em] md:order-none md:w-auto md:border-0 md:pt-0">
+        <a href="index.html" class="hover:text-[#687663]">Inicio</a>
+        <a href="catalogo.html" aria-current="page" class="font-semibold text-[#26352c]">Catálogo</a>
+        <a href="producto.html" class="hover:text-[#687663]">Selección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 pb-20 pt-10 lg:px-8">
+    <nav aria-label="Migas de pan" class="mb-8 text-xs text-[#777b73]">
+      <a href="index.html" class="hover:text-[#26352c]">Inicio</a><span class="mx-2">/</span><span aria-current="page">Catálogo</span>
+    </nav>
+    <div class="mb-9 flex flex-col justify-between gap-4 border-b border-[#d9d8d0] pb-7 sm:flex-row sm:items-end">
+      <div>
+        <p class="mb-3 text-xs uppercase tracking-[0.2em] text-[#687663]">La colección</p>
+        <h1 class="font-serif text-4xl sm:text-5xl">Vestir con intención</h1>
+      </div>
+      <p class="max-w-md text-sm leading-6 text-[#656a62]">Piezas pensadas para acompañarte temporada tras temporada, con una mirada contemporánea y un savoir-faire atemporal.</p>
+    </div>
+
+    <section aria-label="Filtros de productos" class="mb-7 flex flex-col gap-4 border-b border-[#d9d8d0] pb-5 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-3">
+        <label for="category-filter" class="sr-only">Filtrar por categoría</label>
+        <select id="category-filter" class="min-w-40 border border-[#d1d1c9] bg-transparent px-4 py-3 text-sm focus:border-[#26352c] focus:outline-none">
+          <option value="">Todas las categorías</option>
+          <option value="camisas">Camisas</option>
+          <option value="pantalones">Pantalones</option>
+          <option value="calzado">Calzado</option>
+          <option value="accesorios">Accesorios</option>
+        </select>
+        <label for="size-filter" class="sr-only">Filtrar por talla</label>
+        <select id="size-filter" class="min-w-32 border border-[#d1d1c9] bg-transparent px-4 py-3 text-sm focus:border-[#26352c] focus:outline-none">
+          <option value="">Todas las tallas</option>
+          <option value="XS">XS</option>
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="36">36</option>
+          <option value="38">38</option>
+          <option value="40">40</option>
+        </select>
+        <button id="clear-filters" type="button" class="px-2 py-3 text-sm text-[#687663] underline underline-offset-4 hover:text-[#26352c]">Limpiar filtros</button>
+      </div>
+      <p id="results-count" class="text-sm text-[#656a62]" aria-live="polite"></p>
+    </section>
+
+    <section aria-label="Productos de la colección" class="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-6 md:grid-cols-3 lg:grid-cols-4">
+      <article class="product-card group" data-category="camisas" data-sizes="XS S M L" data-name="Camisa de lino Serein">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa clara de lino de corte relajado" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Camisa de lino Serein</h2><p class="mt-1 text-xs text-[#777b73]">Camisas</p></div><span class="whitespace-nowrap text-sm">89 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="pantalones" data-sizes="36 38 40" data-name="Pantalón Épure">
+        <a href="producto.html?sku=pantalon-epure" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Detalle de pantalón vaquero azul de corte recto" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Pantalón Épure</h2><p class="mt-1 text-xs text-[#777b73]">Pantalones</p></div><span class="whitespace-nowrap text-sm">125 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="calzado" data-sizes="36 38 40" data-name="Zapatilla Cour">
+        <a href="producto.html?sku=zapatilla-cour" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatilla de estilo urbano en color rojo" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Zapatilla Cour</h2><p class="mt-1 text-xs text-[#777b73]">Calzado</p></div><span class="whitespace-nowrap text-sm">110 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="accesorios" data-sizes="S M" data-name="Bolso de hombro Atelier">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Bolso de hombro de líneas minimalistas" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Bolso Atelier</h2><p class="mt-1 text-xs text-[#777b73]">Accesorios</p></div><span class="whitespace-nowrap text-sm">145 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="camisas" data-sizes="XS S M L" data-name="Camisa de algodón Rivage">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa de algodón en tono natural" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Camisa Rivage</h2><p class="mt-1 text-xs text-[#777b73]">Camisas</p></div><span class="whitespace-nowrap text-sm">95 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="pantalones" data-sizes="36 38 40" data-name="Pantalón de sastre Ligne">
+        <a href="producto.html?sku=pantalon-epure" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1506629905607-d9b1d5e5e3b4?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pantalón de sastre de silueta recta" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Pantalón Ligne</h2><p class="mt-1 text-xs text-[#777b73]">Pantalones</p></div><span class="whitespace-nowrap text-sm">139 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="calzado" data-sizes="36 38 40" data-name="Zapatilla basse Sol">
+        <a href="producto.html?sku=zapatilla-cour" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatillas blancas de piel con diseño sencillo" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Zapatilla Sol</h2><p class="mt-1 text-xs text-[#777b73]">Calzado</p></div><span class="whitespace-nowrap text-sm">105 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="accesorios" data-sizes="S M" data-name="Cinturón Boucle">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1624222247344-550fb8b4d976?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Cinturón de piel en color marrón oscuro" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Cinturón Boucle</h2><p class="mt-1 text-xs text-[#777b73]">Accesorios</p></div><span class="whitespace-nowrap text-sm">65 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="camisas" data-sizes="XS S M L" data-name="Blusa légère">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1564257577-4e8d5dfe83b7?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Blusa ligera de manga larga" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Blusa Légère</h2><p class="mt-1 text-xs text-[#777b73]">Camisas</p></div><span class="whitespace-nowrap text-sm">99 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="pantalones" data-sizes="36 38 40" data-name="Vaquero Horizon">
+        <a href="producto.html?sku=pantalon-epure" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Vaqueros de mezclilla de corte moderno" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Vaquero Horizon</h2><p class="mt-1 text-xs text-[#777b73]">Pantalones</p></div><span class="whitespace-nowrap text-sm">119 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="calzado" data-sizes="36 38 40" data-name="Mocasín Maison">
+        <a href="producto.html?sku=zapatilla-cour" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Calzado de piel de estilo clásico" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Mocasín Maison</h2><p class="mt-1 text-xs text-[#777b73]">Calzado</p></div><span class="whitespace-nowrap text-sm">155 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="accesorios" data-sizes="S M" data-name="Gafas Rivoli">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Gafas de sol de montura oscura" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Gafas Rivoli</h2><p class="mt-1 text-xs text-[#777b73]">Accesorios</p></div><span class="whitespace-nowrap text-sm">90 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="camisas" data-sizes="XS S M L" data-name="Polo Côte">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1625910513413-5fc45e5f4c10?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Polo de algodón de manga corta" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Polo Côte</h2><p class="mt-1 text-xs text-[#777b73]">Camisas</p></div><span class="whitespace-nowrap text-sm">79 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="pantalones" data-sizes="36 38 40" data-name="Pantalón de lino Été">
+        <a href="producto.html?sku=pantalon-epure" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pantalón de lino claro para verano" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Pantalón Été</h2><p class="mt-1 text-xs text-[#777b73]">Pantalones</p></div><span class="whitespace-nowrap text-sm">115 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="calzado" data-sizes="36 38 40" data-name="Zapatilla Rive">
+        <a href="producto.html?sku=zapatilla-cour" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapatillas deportivas de silueta baja" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Zapatilla Rive</h2><p class="mt-1 text-xs text-[#777b73]">Calzado</p></div><span class="whitespace-nowrap text-sm">112 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="accesorios" data-sizes="S M" data-name="Cartera Compagnon">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Accesorio de piel en tono neutro" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Cartera Compagnon</h2><p class="mt-1 text-xs text-[#777b73]">Accesorios</p></div><span class="whitespace-nowrap text-sm">72 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="camisas" data-sizes="XS S M L" data-name="Camisa rayas Marais">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Camisa de rayas de inspiración clásica" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Camisa Marais</h2><p class="mt-1 text-xs text-[#777b73]">Camisas</p></div><span class="whitespace-nowrap text-sm">105 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="pantalones" data-sizes="36 38 40" data-name="Pantalón ample Rive Gauche">
+        <a href="producto.html?sku=pantalon-epure" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pantalón amplio de corte contemporáneo" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Pantalón Rive Gauche</h2><p class="mt-1 text-xs text-[#777b73]">Pantalones</p></div><span class="whitespace-nowrap text-sm">132 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="calzado" data-sizes="36 38 40" data-name="Derby Atelier">
+        <a href="producto.html?sku=zapatilla-cour" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Zapato urbano de piel en color oscuro" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Derby Atelier</h2><p class="mt-1 text-xs text-[#777b73]">Calzado</p></div><span class="whitespace-nowrap text-sm">168 €</span></div>
+        </a>
+      </article>
+      <article class="product-card group" data-category="accesorios" data-sizes="S M" data-name="Pañuelo Jardin">
+        <a href="producto.html?sku=camisa-lino" class="block">
+          <div class="aspect-[4/5] overflow-hidden bg-[#e8e5de]"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pañuelo estampado de tonos suaves" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy"></div>
+          <div class="flex justify-between gap-2 pt-3"><div><h2 class="text-sm">Pañuelo Jardin</h2><p class="mt-1 text-xs text-[#777b73]">Accesorios</p></div><span class="whitespace-nowrap text-sm">58 €</span></div>
+        </a>
+      </article>
+    </section>
+    <p id="empty-results" class="hidden py-20 text-center font-serif text-2xl">No encontramos productos con esos filtros.</p>
+  </main>
+
+  <footer id="footer" class="bg-[#26352c] text-[#f7f5f0]">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div><a href="index.html" class="font-serif text-xl tracking-[0.16em]">MAISON AURORE</a><p class="mt-4 max-w-xs text-sm leading-6 text-[#c2c9c0]">Esenciales contemporáneos, diseñados para durar. Una maison independiente con raíces en París.</p></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Categorías</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="catalogo.html?category=calzado" class="hover:text-white">Calzado</a></li><li><a href="catalogo.html?category=camisas" class="hover:text-white">Camisas</a></li><li><a href="catalogo.html?category=pantalones" class="hover:text-white">Pantalones</a></li><li><a href="catalogo.html?category=accesorios" class="hover:text-white">Accesorios</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">La maison</h2><ul class="space-y-2 text-sm text-[#c2c9c0]"><li><a href="#footer" class="hover:text-white">Sobre la marca</a></li><li><a href="#footer" class="hover:text-white">Términos y condiciones</a></li><li><a href="#footer" class="hover:text-white">Política de privacidad</a></li></ul></div>
+      <div><h2 class="mb-4 text-xs uppercase tracking-[0.16em]">Contacto</h2><p class="text-sm leading-6 text-[#c2c9c0]"><a href="mailto:bonjour@maisonaurore.fr" class="hover:text-white">bonjour@maisonaurore.fr</a><br>París, Francia</p></div>
+    </div>
+    <div class="border-t border-white/15 px-5 py-5 text-center text-xs text-[#c2c9c0]">© 2026 Maison Aurore. Todos los derechos reservados.</div>
+  </footer>
+  <script>
+    const categoryFilter = document.querySelector('#category-filter');
+    const sizeFilter = document.querySelector('#size-filter');
+    const searchInput = document.querySelector('#site-search');
+    const productCards = [...document.querySelectorAll('.product-card')];
+    const query = new URLSearchParams(window.location.search);
+
+    categoryFilter.value = query.get('category') || '';
+    sizeFilter.value = query.get('size') || '';
+    searchInput.value = query.get('q') || '';
+
+    function updateProducts() {
+      const category = categoryFilter.value;
+      const size = sizeFilter.value;
+      const search = searchInput.value.trim().toLocaleLowerCase('es');
+      let visibleCount = 0;
+
+      productCards.forEach((card) => {
+        const matchesCategory = !category || card.dataset.category === category;
+        const matchesSize = !size || card.dataset.sizes.split(' ').includes(size);
+        const matchesSearch = !search || card.dataset.name.toLocaleLowerCase('es').includes(search);
+        const isVisible = matchesCategory && matchesSize && matchesSearch;
+        card.classList.toggle('hidden', !isVisible);
+        if (isVisible) visibleCount += 1;
+      });
+
+      document.querySelector('#results-count').textContent = `${visibleCount} ${visibleCount === 1 ? 'producto' : 'productos'}`;
+      document.querySelector('#empty-results').classList.toggle('hidden', visibleCount > 0);
+      const params = new URLSearchParams();
+      if (category) params.set('category', category);
+      if (size) params.set('size', size);
+      if (search) params.set('q', search);
+      history.replaceState(null, '', `${window.location.pathname}${params.size ? `?${params}` : ''}`);
+    }
+
+    sizeFilter.addEventListener('change', updateProducts);
+    categoryFilter.addEventListener('change', updateProducts);
+    searchInput.addEventListener('input', updateProducts);
+    document.querySelector('#clear-filters').addEventListener('click', () => {
+      categoryFilter.value = '';
+      sizeFilter.value = '';
+      searchInput.value = '';
+      updateProducts();
+    });
+
+    const savedCount = Number(localStorage.getItem('maison-aurore-cart') || 0);
+    document.querySelectorAll('[data-cart-count]').forEach((badge) => {
+      badge.textContent = Number.isFinite(savedCount) && savedCount > 0 ? savedCount : '0';
+    });
+    updateProducts();
+  </script>
+</body>
+</html>
+
